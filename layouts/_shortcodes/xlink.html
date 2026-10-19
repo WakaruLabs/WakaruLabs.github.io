@@ -1,0 +1,5 @@
+{{- $key := .Get 0 -}}
+{{- $url := index hugo.Data.xlinks $key -}}
+{{- if not $url }}{{ errorf "xlink: unknown key %q at %s" $key .Position }}{{ end -}}
+<a href="{{- $url -}}">{{ .Inner | strings.TrimSpace | .Page.RenderString }}</a>
+

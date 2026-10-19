@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wakaru Labs</title>
+<style>
+
+html{
+  --wakaru-color: #ff119c;
+  --wakaru-dark-color: #d70e84;
+}
+
+body {
+  background:  linear-gradient(90deg,
+    var(--wakaru-dark-color) 0%,
+    var(--wakaru-color) 20%,
+    var(--wakaru-color) 80%,
+    var(--wakaru-dark-color) 100%
+  );
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 
+}
+.contents {
+  background: #fff;
+  border-radius: 30px;
+  border: 4px solid black;
+  max-width: 50rem;
+  margin: 20px auto 0px auto;
+  overflow: hidden;
+  /* use drop-shadow rather than box shadow to 
+    avoid firefox visual anti-aliasing bug */
+  filter: drop-shadow(3px 3px 0px black);
+}
+
+main {
+  padding: 5px 10px 5px 10px;
+}
+
+p,h1 {
+  padding:0px;
+}
+
+p {
+  text-align: left;
+}
+
+h1 {
+  margin: 0px 40px 0px 40px;
+  border-bottom: 2px dotted #DDD;
+}
+
+@keyframes bounce {
+  0%   { transform: scaleY(1); }
+  20%  { transform: scaleY(1.08); }
+  60%  { transform: scaleY(0.95); }
+  90%  { transform: scaleY(1.02); }
+  100% { transform: scaleY(1); }
+}
+
+img {
+  max-width: 100%;
+}
+
+h1 > img {
+  margin: 3px;
+  margin-bottom: 0px;
+}
+
+a {
+  color: blue;
+}
+
+a:visited, nav a:hover, nav a:focus {
+  color: var(--wakaru-dark-color);
+}
+
+.wugaru {
+  background-image: url(./wugaru.svg);
+  height: 200px;
+  width: 200px;
+  margin: 50px auto 5px auto;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform-origin: bottom center;
+  filter: drop-shadow(3px 3px 2px #0006)
+}
+
+.wugaru:hover {
+  background-image: url(./wugaru-shock.svg);
+  animation: bounce 0.3s ease-in-out;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: stretch;
+  margin-bottom: 0;
+  padding:0;
+}
+
+nav a {
+  display: block;
+  background-color: black;
+  border-radius: 20px 20px 0 0;
+  border: 4px solid black;
+  margin: 0px 1px -10px 1px;
+  padding-bottom: 10px;
+  color: white;
+  flex: 1;
+  filter: drop-shadow(0px 0px 5px #0008);
+  /* box-shadow: 0 0 5px 3px #0008, 0 -1px 3px #0008; */
+  transition: transform 0.05s ease-in-out;
+}
+
+
+nav a:visited {
+  color: var(--wakaru-dark-color);
+}
+
+nav a:hover, nav a:focus {
+  transform: translateY(-3px);
+  transform-origin: bottom;
+  background-color: white;
+}
+
+ul.dialog-choices {
+  font-family: monospace;
+  list-style: '→';
+}
+
+</style>
+<link rel="icon" href="favicon.svg" />
+</head>
+<body>
+<div class="contents">
+<main>
+<h1><a href="/"><img src="logo.svg" alt="Wakaru "></a>Labs</h1>
+
+{{ block "main" . }}{{ end }}
+
+</main>
+<nav>
+<a href="{{ hugo.Data.xlinks.contact }}">Contact Us</a>
+<a href="https://github.com/WakaruLabs/ontologize">Ontolize</a>
+</nav>
+</div>
+<div class="wugaru"></div>
+</body>
+</html>
+
