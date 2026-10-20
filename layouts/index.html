@@ -1,3 +1,9 @@
 {{ define "main" }}
+<div class="box">
+<main class="content">
+ {{ partial "logo.html" . }}
  {{ .Content }} 
+</main>
+ {{ partial "nav.html" . }}
+</div>
 {{ end }}

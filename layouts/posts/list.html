@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ partial "header.html" . }}
+
+  {{ range (.Paginate .Pages.ByDate.Reverse).Pages }}
+    <article class="box">
+      <header class="complex">
+      <h1><a href="{{ .RelPermalink }}">{{ .Title }}</a></h1>
+      <div>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006 January 2" }}
+      </time>
+      {{ with .Params.author }}
+        <span>By {{.}}</span>
+      {{ end }}
+      </div>
+      </header>
+      <div class="content">
+      {{ .Summary }}
+      {{ if .Truncated }}
+      <div><a href="{{ .RelPermalink }}">→ Read more</a></div>
+      {{ end }}
+      </div>
+      {{ with .GetTerms "tags" }}
+      <ul class="tags">
+        {{ range .}}
+          <li><a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
+        {{end}}
+      <ul>
+      {{ end}}
+    </article>
+  {{ end }}
+  <div class="box">
+  {{ template "_internal/pagination.html" . }}
+  </div>
+{{ end }}
