@@ -25,11 +25,13 @@
         {{ range .}}
           <li><a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
         {{end}}
-      <ul>
+      </ul>
       {{ end}}
     </article>
   {{ end }}
+  {{ if gt .Paginator.TotalPages 1 }}
   <div class="box">
   {{ template "_internal/pagination.html" . }}
   </div>
+  {{ end }}
 {{ end }}

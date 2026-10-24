@@ -1,4 +1,6 @@
 {{ define "main" }}
+{{ partial "header.html" . }}
+  <main class="box">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 
@@ -7,4 +9,5 @@
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{ end }}
   </ul>
+  </main>
 {{ end }}
