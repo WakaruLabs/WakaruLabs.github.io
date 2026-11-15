@@ -30,7 +30,7 @@
     </article>
   {{ end }}
   {{ if gt .Paginator.TotalPages 1 }}
-  <div class="box">
+  <div class="box pagination">
   {{ template "_internal/pagination.html" . }}
   </div>
   {{ end }}

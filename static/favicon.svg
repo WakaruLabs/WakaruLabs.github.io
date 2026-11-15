@@ -2,13 +2,13 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="102.14394mm"
-   height="102.14394mm"
-   viewBox="0 0 102.14394 102.14394"
+   width="56.895374mm"
+   height="55.947903mm"
+   viewBox="0 0 56.895374 55.947903"
    version="1.1"
    id="svg1"
-   sodipodi:docname="favicon.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="favicon.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -21,81 +21,129 @@
      borderopacity="0.25"
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="true"
+     inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="1.8428698"
-     inkscape:cx="146.78194"
-     inkscape:cy="193.7196"
+     inkscape:zoom="2.227426"
+     inkscape:cx="86.422623"
+     inkscape:cy="184.51791"
      inkscape:window-width="1910"
      inkscape:window-height="1144"
      inkscape:window-x="1920"
      inkscape:window-y="27"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1">
-    <inkscape:page
-       x="0"
-       y="0"
-       width="102.14394"
-       height="102.14394"
-       id="page12"
-       margin="0"
-       bleed="0" />
-  </sodipodi:namedview>
+     inkscape:current-layer="layer1" />
   <defs
      id="defs1">
     <linearGradient
-       id="linearGradient21"
+       id="linearGradient1"
        inkscape:collect="always">
       <stop
-         style="stop-color:#ff119c;stop-opacity:1;"
-         offset="0"
-         id="stop22" />
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.32789856"
+         id="stop1" />
       <stop
-         style="stop-color:#d70e84;stop-opacity:1;"
+         style="stop-color:#ffffff;stop-opacity:0;"
          offset="1"
-         id="stop21" />
+         id="stop2" />
     </linearGradient>
-    <linearGradient
+    <radialGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient21"
-       id="linearGradient22"
-       x1="69.228149"
-       y1="49.730686"
-       x2="82.474968"
-       y2="62.321823"
-       gradientUnits="userSpaceOnUse" />
+       xlink:href="#linearGradient1"
+       id="radialGradient2"
+       cx="102.53102"
+       cy="85.653122"
+       fx="102.53102"
+       fy="85.653122"
+       r="25.776201"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.078341,0,0,1.078341,-8.0323843,-6.7101526)" />
   </defs>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-30.243676,-4.9542893)">
+     transform="translate(-74.083333,-57.679168)">
     <circle
-       style="fill:url(#linearGradient22);stroke:#ffffff;stroke-width:12.4;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:3.24;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-       id="circle21"
-       cx="81.315643"
-       cy="56.026257"
-       r="44.871967" />
+       style="fill:url(#radialGradient2);stroke-width:12.4;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:3.24;paint-order:stroke markers fill"
+       id="path1"
+       cx="102.53102"
+       cy="85.653122"
+       r="27.795534" />
     <g
-       id="g15"
-       transform="matrix(1.5874951,0,0,1.5874951,-48.824913,-34.460621)"
-       style="stroke-width:1.03866">
+       id="g13"
+       transform="translate(37.915301,-100.31733)"
+       inkscape:export-filename="branding-kit-0.1.1/logo-square.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path6"
+         inkscape:transform-center-x="-9.5690081"
+         inkscape:transform-center-y="-9.5693039"
+         id="use10"
+         transform="rotate(-45,64.788161,185.90517)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use10"
+         inkscape:transform-center-x="9.5693086"
+         inkscape:transform-center-y="-9.5690034"
+         id="use11"
+         transform="rotate(-90,64.788161,185.90517)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use11"
+         inkscape:transform-center-x="9.5690081"
+         inkscape:transform-center-y="9.5693133"
+         id="use12"
+         transform="rotate(-90,64.788161,185.90517)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use12"
+         inkscape:transform-center-x="-9.5693086"
+         inkscape:transform-center-y="9.5690128"
+         id="use13"
+         transform="rotate(-90,64.788161,185.90517)" />
       <path
+         style="opacity:1;fill:#ff119c;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:7.2;paint-order:stroke markers fill"
+         d="m 82.850348,158.11279 -9.608266,7.85779 -37.07405,9.34261 v 22.83174 c 0,0 19.652829,-23.2712 39.089886,-22.93509 -0.35897,18.21782 -16.294684,38.73456 -16.294684,38.73456 l 15.874717,-0.168 10.919118,-38.65055 7.304637,-6.45874 0.0017,-10.5523 z"
          id="path13"
-         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;stroke-width:0.629924;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:3.24;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000"
-         d="m 56.618379,39.170783 0.73025,2.536934 0.128613,22.618369 h -0.0053 l 0.576096,1.927366 h 2.071036 l 1.89645,-1.927366 h -0.0061 l 20.108742,-20.91117 20.088094,20.91117 1.9463,1.927366 h 2.02119 l 0.5761,-1.927366 0.52148,-22.55494 0.81218,-2.600363 h -4.70926 l -0.0184,1.414689 0.33475,19.726434 -20.246614,-21.102309 -2.564241,-0.02642 -20.271702,21.035368 0.674754,-19.569644 0.01744,-1.478117 z"
-         sodipodi:nodetypes="cccccccccccccccccccccccc" />
+         sodipodi:nodetypes="ccccccccccc" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path6"
+         inkscape:transform-center-x="-0.000255"
+         inkscape:transform-center-y="13.875596"
+         id="use9"
+         transform="rotate(90,64.788161,185.90517)" />
       <path
-         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;stroke-width:0.629924;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:3.24;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000"
-         d="m 67.667301,61.586986 v 4.677699 h 1.788406 25.162938 c 0,0 1.025152,11.112268 0.482745,11.536051 -0.542405,0.423799 -7.023289,0 -7.023289,0 h -2.0442 v 4.091722 h 2.0442 9.157373 c 0.879049,0 2.024207,-1.0483 2.024207,-2.20445 l -0.678232,-15.149716 -2.946687,-3.021673 -26.179055,0.07041 z"
-         id="path14"
-         sodipodi:nodetypes="cccczcccccccccc" />
-      <path
-         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;stroke-width:0.629924;stroke-linecap:square;stroke-linejoin:bevel;stroke-miterlimit:3.24;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000"
-         d="m 72.724872,64.163875 v 2.04754 c 0,7.297442 -8.013862,11.4334 -8.466778,11.4334 l -0.01312,4.15689 c 3.128083,0 12.57171,-6.935179 12.57171,-15.59029 v -2.04754 z"
-         id="path15"
-         sodipodi:nodetypes="csccscc" />
+         id="path6"
+         style="fill:#1a1a1a;stroke:#000000;stroke-width:0.300001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:7.2;paint-order:stroke markers fill"
+         d="m 73.351941,183.49876 v 0.001 1.00951 h -2.796555 v 0.7 1.3912 0.7 h 2.796555 v 1.00969 0.001 l 0.484136,-0.0685 0.03038,-0.003 c 0.95807,-0.11864 4.009362,-0.78261 6.702784,-0.74545 2.82849,0.0391 5.27868,0.69482 5.83332,0.77781 0.01297,0.003 0.0067,0.001 0.01854,0.003 l 0.21246,0.0373 c 2.446661,-0.41302 4.389567,-1.13752 5.581987,-2.40584 l -0.0014,-6.6e-4 0.0014,-7e-4 c -3.072938,-0.50488 -4.272546,-1.06243 -5.581987,-2.40581 l -0.231002,0.0405 h -6.94e-4 c -0.554839,0.083 -3.004464,0.73882 -5.832607,0.77783 -2.692989,0.0373 -5.743362,-0.62683 -6.701701,-0.74549 z"
+         sodipodi:nodetypes="ccccccccccccssccccccccscc"
+         inkscape:transform-center-x="-16.747958"
+         inkscape:transform-center-y="0.00037564036" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path6"
+         inkscape:transform-center-x="13.875591"
+         inkscape:transform-center-y="0.00025965302"
+         id="use8"
+         transform="rotate(180,64.788161,185.90517)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path6"
+         inkscape:transform-center-x="0.000255"
+         inkscape:transform-center-y="-13.875586"
+         id="use7"
+         transform="rotate(-90,64.788161,185.90517)" />
     </g>
   </g>
 </svg>
